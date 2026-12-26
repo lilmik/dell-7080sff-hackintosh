@@ -1,0 +1,6 @@
+EFI/** -text
+EFI/**/.gitkeep -whitespace
+Profiles/*.plist -text
+Licenses/** -text -diff
+*.command text eol=lf
+*.md text eol=lf
